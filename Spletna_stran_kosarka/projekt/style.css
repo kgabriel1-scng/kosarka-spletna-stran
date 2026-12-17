@@ -1,0 +1,879 @@
+/* =========================================================
+   1. KOREN DOKUMENTA (*, html, body)
+   ========================================================= */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+    overflow-x: hidden;
+    touch-action: manipulation;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    background-color: #090d16;
+    color: #e2e8f0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    touch-action: manipulation;
+}
+
+/* =========================================================
+   2. DOSTOPNOST – POVEČAVA PISAVE (#vecji-tekst)
+   ========================================================= */
+.skrito-stikalo {
+    display: none;
+}
+
+#vecji-tekst:checked ~ #navigacija .gumb-dostopnost {
+    background-color: #f97316;
+    color: #ffffff;
+    border-color: #f97316;
+}
+
+#vecji-tekst:checked ~ #glava .podnaslov {
+    font-size: 21px;
+}
+
+#vecji-tekst:checked ~ .vsebina h2 {
+    font-size: 36px;
+}
+
+#vecji-tekst:checked ~ .vsebina h3 {
+    font-size: 24px;
+}
+
+#vecji-tekst:checked ~ .vsebina p,
+#vecji-tekst:checked ~ .vsebina li,
+#vecji-tekst:checked ~ .vsebina td,
+#vecji-tekst:checked ~ .vsebina th,
+#vecji-tekst:checked ~ .vsebina label,
+#vecji-tekst:checked ~ .vsebina input {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+#vecji-tekst:checked ~ #noga p {
+    font-size: 17px;
+}
+
+/* =========================================================
+   3. NAVIGACIJA (#navigacija)
+   ========================================================= */
+#navigacija {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba(9, 13, 22, 0.9);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nav-notranjost {
+    width: 90%;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 16px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.logotip {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.logotip span {
+    color: #f97316;
+}
+
+.nav-povezave {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.nav-povezave a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.nav-povezave a:hover {
+    color: #f97316;
+}
+
+.gumb-dostopnost {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: #f8fafc;
+    border: 1px solid rgba(249, 115, 22, 0.6);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.gumb-dostopnost:hover {
+    background-color: rgba(249, 115, 22, 0.2);
+    transform: translateY(-1px);
+}
+
+/* =========================================================
+   4. UVODNA GLAVA S SLIKO ZA OZADJE (#glava)
+   ========================================================= */
+#glava {
+    background-color: #0f172a;
+    background-image: linear-gradient(
+                          to right,
+                          rgba(9, 13, 22, 0.90) 0%,
+                          rgba(9, 13, 22, 0.74) 55%,
+                          rgba(9, 13, 22, 0.35) 100%
+                      ),
+                      url("images/slika3.jpg");
+    background-size: cover;
+    background-position: right 22%;
+    background-repeat: no-repeat;
+    text-align: left;
+    padding: 90px 20px 75px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glava-vsebina {
+    width: 90%;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.znacka {
+    display: inline-block;
+    background-color: rgba(249, 115, 22, 0.2);
+    color: #fdba74;
+    border: 1px solid rgba(249, 115, 22, 0.5);
+    border-radius: 999px;
+    padding: 6px 16px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 22px;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1px;
+    max-width: 620px;
+    margin: 0 0 20px 0;
+}
+
+p {
+    color: #cbd5e1;
+    text-align: left;
+    margin: 0 0 16px 0;
+}
+
+.podnaslov {
+    color: #e2e8f0;
+    font-size: 18px;
+    max-width: 580px;
+    margin: 0 0 30px 0;
+    text-align: left;
+    transition: font-size 0.2s ease;
+}
+
+.gumb-glavni {
+    display: inline-block;
+    background-color: #f97316;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 30px;
+    border-radius: 999px;
+    box-shadow: 0 10px 25px rgba(249, 115, 22, 0.4);
+    transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gumb-glavni:hover {
+    background-color: #ea580c;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(249, 115, 22, 0.55);
+}
+
+.statistika {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+.stat-kartica {
+    background-color: rgba(9, 13, 22, 0.72);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 16px;
+    padding: 18px 24px;
+    width: 180px;
+}
+
+.stat-stevilka {
+    display: block;
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.stat-opis {
+    color: #cbd5e1;
+    font-size: 13px;
+}
+/* =========================================================
+   5. GLAVNA VSEBINA IN UVODNI RAZDELEK (.vsebina, #o-kosarki)
+   ========================================================= */
+.vsebina {
+    width: 90%;
+    max-width: 1080px;
+    margin: 50px auto;
+}
+
+.sekcija {
+    padding: 16px 0;
+}
+
+.nadnaslov {
+    display: block;
+    color: #f97316;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin: 0 0 18px 0;
+    transition: font-size 0.2s ease;
+}
+
+strong {
+    color: #ffffff;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-image: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.15), transparent);
+    margin: 45px 0;
+}
+
+/* =========================================================
+   6. PRAVILA IN OPREMA (#pravila-oprema)
+   ========================================================= */
+.mreza-dve {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.kartica {
+    flex: 1 1 300px;
+    background-color: #111827;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.kartica:hover {
+    border-color: rgba(249, 115, 22, 0.5);
+    transform: translateY(-4px);
+}
+
+h3 {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 12px 0;
+    transition: font-size 0.2s ease;
+}
+
+.kartica ol,
+.kartica ul {
+    padding-left: 20px;
+    margin: 0;
+    color: #cbd5e1;
+}
+
+.kartica li {
+    margin-bottom: 10px;
+}
+
+/* =========================================================
+   7. GALERIJA IN CELOZASLONSKI PRIKAZ (#galerija)
+   ========================================================= */
+.galerija-mreza {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.slika-okvir {
+    flex: 1 1 300px;
+    background-color: #111827;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.slika-povezava {
+    display: block;
+    cursor: zoom-in;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.slika-sport {
+    width: 100%;
+    max-width: 100%;
+    height: 290px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.slika-sport:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 24px rgba(249, 115, 22, 0.25);
+}
+
+.opis-slike {
+    font-size: 14px;
+    color: #94a3b8;
+    margin: 12px 4px 2px 4px;
+    text-align: center;
+}
+
+.celozaslonska-slika {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(5, 8, 15, 0.92);
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.celozaslonska-slika:target {
+    display: flex;
+}
+
+.zapri-ozadje {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: zoom-out;
+}
+
+.velika-vsebina {
+    position: relative;
+    z-index: 1001;
+    max-width: 90%;
+    max-height: 90%;
+    text-align: center;
+}
+
+.gumb-zapri {
+    position: absolute;
+    top: -16px;
+    right: -16px;
+    background-color: #f97316;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 700;
+    width: 38px;
+    height: 38px;
+    line-height: 36px;
+    text-align: center;
+    border-radius: 999px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.gumb-zapri:hover {
+    background-color: #ea580c;
+    transform: scale(1.1);
+}
+
+.velika-vsebina img {
+    max-width: 100%;
+    max-height: 85vh;
+    border-radius: 14px;
+    border: 2px solid rgba(249, 115, 22, 0.7);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+}
+
+/* =========================================================
+   8. TABELA ŠPORTNIKOV (#sportniki, #tabela-sportniki)
+   ========================================================= */
+.tabela-ovoj {
+    background-color: #111827;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    margin-top: 20px;
+}
+
+#tabela-sportniki {
+    width: 100%;
+    min-width: 540px;
+    border-collapse: collapse;
+}
+
+#tabela-sportniki th,
+#tabela-sportniki td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+#tabela-sportniki th {
+    background-color: #1e293b;
+    color: #f8fafc;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+#tabela-sportniki tbody tr {
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#tabela-sportniki tbody tr:last-child td {
+    border-bottom: none;
+}
+
+#tabela-sportniki tbody tr:hover {
+    background-color: rgba(249, 115, 22, 0.12);
+}
+
+.povezava-igralec {
+    color: #ffffff;
+    text-decoration: underline;
+    text-decoration-color: rgba(249, 115, 22, 0.6);
+    text-underline-offset: 4px;
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.povezava-igralec::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+
+#tabela-sportniki tbody tr:hover .povezava-igralec,
+#tabela-sportniki tbody tr:hover .povezava-igralec strong {
+    color: #f97316;
+    text-decoration-color: #f97316;
+}
+
+.oznaka-drzave {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #f8fafc;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   9. OBRAZEC ZA E-NOVICE (#novice)
+   ========================================================= */
+.novice-kartica {
+    background-color: #111827;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    margin-top: 20px;
+}
+
+.obrazec-novice {
+    margin-top: 20px;
+}
+
+.obrazec-vrstica {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.polje-skupina {
+    flex: 1 1 240px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.polje-skupina label {
+    color: #f8fafc;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.polje-skupina input {
+    width: 100%;
+    background-color: #090d16;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 12px;
+    padding: 13px 16px;
+    font-family: inherit;
+    font-size: 15px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.polje-skupina input:focus {
+    outline: none;
+    border-color: #f97316;
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.25);
+}
+
+.polje-strinjanje {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 6px 0 22px 0;
+}
+
+.polje-strinjanje input {
+    margin-top: 5px;
+    accent-color: #f97316;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+.polje-strinjanje label {
+    color: #cbd5e1;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.gumb-prijava {
+    background-color: #f97316;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 28px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(249, 115, 22, 0.35);
+    transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gumb-prijava:hover {
+    background-color: #ea580c;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(249, 115, 22, 0.5);
+}
+
+.potrdilo-prijave {
+    display: none;
+    margin-top: 20px;
+    padding: 16px 20px;
+    background-color: rgba(34, 197, 94, 0.14);
+    border: 1px solid rgba(34, 197, 94, 0.45);
+    border-radius: 12px;
+    color: #bbf7d0;
+    font-size: 15px;
+}
+
+.potrdilo-prijave:target {
+    display: block;
+}
+
+/* =========================================================
+   10. URADNE POVEZAVE (#povezave)
+   ========================================================= */
+.povezave-blok {
+    text-align: center;
+}
+
+.povezave-blok p {
+    text-align: center;
+}
+
+.povezave {
+    margin-top: 24px;
+}
+
+.povezava-gumb {
+    display: inline-block;
+    background-color: #111827;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 13px 24px;
+    margin: 8px;
+    border: 1px solid rgba(249, 115, 22, 0.6);
+    border-radius: 12px;
+    transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.povezava-gumb:hover {
+    background-color: #f97316;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(249, 115, 22, 0.35);
+}
+
+/* =========================================================
+   11. UPORABLJENI VIRI (#viri)
+   ========================================================= */
+.seznam-virov {
+    background-color: #111827;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 24px 24px 24px 40px;
+    margin: 16px 0 0 0;
+}
+
+.seznam-virov li {
+    margin-bottom: 10px;
+    color: #cbd5e1;
+}
+
+.seznam-virov li:last-child {
+    margin-bottom: 0;
+}
+
+.povezava-vir {
+    color: #fb923c;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(251, 146, 60, 0.4);
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.povezava-vir:hover {
+    color: #ffffff;
+    border-bottom-color: #ffffff;
+}
+
+/* =========================================================
+   12. NOGA SPLETNE STRANI (#noga)
+   ========================================================= */
+#noga {
+    background-color: #05080f;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 28px 20px;
+    margin-top: 60px;
+    text-align: center;
+}
+
+#noga p {
+    color: #64748b;
+    font-size: 14px;
+    text-align: center;
+    margin: 0;
+}
+
+/* =========================================================
+   13. PRILAGODITEV ZA MOBILNE TELEFONE (pod 600px)
+   ========================================================= */
+@media (max-width: 600px) {
+    html {
+        scroll-padding-top: 20px;
+    }
+
+    #navigacija {
+        position: static; /* Na telefonu ne zakriva vsebine med branjem */
+    }
+
+    .nav-notranjost {
+        width: 92%;
+        padding: 14px 0;
+        gap: 12px;
+    }
+
+    .logotip {
+        order: 1;
+        font-size: 20px;
+    }
+
+    .gumb-dostopnost {
+        order: 2;
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .nav-povezave {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 8px 12px;
+        padding-top: 10px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-povezave a {
+        font-size: 13px;
+        padding: 4px 8px;
+        background-color: rgba(255, 255, 255, 0.04);
+        border-radius: 8px;
+    }
+
+    #glava {
+        padding: 48px 16px 44px 16px;
+    }
+
+    .glava-vsebina {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .podnaslov {
+        font-size: 15px;
+        margin-bottom: 24px;
+    }
+
+    .gumb-glavni {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .statistika {
+        gap: 10px;
+        margin-top: 32px;
+    }
+
+    .stat-kartica {
+        flex: 1 1 0;
+        width: auto;
+        min-width: 92px;
+        padding: 12px 8px;
+    }
+
+    .stat-stevilka {
+        font-size: 18px;
+    }
+
+    .stat-opis {
+        font-size: 11px;
+    }
+
+    .vsebina {
+        width: 92%;
+        margin: 28px auto;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    hr {
+        margin: 30px 0;
+    }
+
+    .kartica,
+    .slika-okvir {
+        flex: 1 1 100%;
+        min-width: 0;
+    }
+
+    .kartica {
+        padding: 20px;
+    }
+
+    .slika-sport {
+        height: 210px;
+    }
+
+    .gumb-zapri {
+        top: 10px;
+        right: 10px;
+    }
+
+    #tabela-sportniki th,
+    #tabela-sportniki td {
+        padding: 12px 14px;
+        font-size: 14px;
+    }
+
+    .novice-kartica {
+        padding: 20px 18px;
+    }
+
+    .polje-skupina {
+        flex: 1 1 100%;
+    }
+
+    .gumb-prijava {
+        width: 100%;
+    }
+
+    .povezava-gumb {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .seznam-virov {
+        padding: 18px 18px 18px 34px;
+    }
+}

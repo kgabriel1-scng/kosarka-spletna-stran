@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <!-- Osnovne nastavitve HTML5 dokumenta, nastavitve zaslona in povezava na zunanji CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Košarka – Igra hitrosti in natančnosti</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+
+    <!-- Skrito stikalo za povečavo besedila brez JavaScripta -->
+    <input type="checkbox" id="vecji-tekst" class="skrito-stikalo">
+
+    <!-- Navigacijska vrstica na vrhu strani -->
+    <div id="navigacija">
+        <div class="nav-notranjost">
+            <a href="#glava" class="logotip">KOŠARKA<span>.</span></a>
+            <div class="nav-povezave">
+                <a href="#o-kosarki">O športu</a>
+                <a href="#pravila-oprema">Pravila in oprema</a>
+                <a href="#galerija">Galerija</a>
+                <a href="#sportniki">Športniki</a>
+                <a href="#novice">E-novice</a>
+                <a href="#povezave">Povezave</a>
+                <a href="#viri">Viri</a>
+            </div>
+            <!-- Gumb za dostopnost (povečava pisave) -->
+            <label for="vecji-tekst" class="gumb-dostopnost" title="Povečaj ali ponastavi velikost besedila">A+ Pisava</label>
+        </div>
+    </div>
+
+    <!-- Uvodna glava s sliko za ozadje (Hero sekcija) -->
+    <div id="glava">
+        <div class="glava-vsebina">
+            <span class="znacka">OLIMPIJSKI ŠPORT • OD 1891</span>
+            <h1>Igra hitrosti, natančnosti in moštvenega duha.</h1>
+            <p class="podnaslov">
+                Košarka združuje atletiko, taktiko in nepredvidljive zaključke v zadnjih sekundah. 
+                Spoznaj njena pravila, ključno opremo in največje legende pod obroči.
+            </p>
+            <a href="#o-kosarki" class="gumb-glavni">Razišči šport</a>
+
+            <!-- Hitra statistika v treh karticah -->
+            <div class="statistika">
+                <div class="stat-kartica">
+                    <span class="stat-stevilka">3,05 m</span>
+                    <span class="stat-opis">Višina obroča</span>
+                </div>
+                <div class="stat-kartica">
+                    <span class="stat-stevilka">24 s</span>
+                    <span class="stat-opis">Čas za napad</span>
+                </div>
+                <div class="stat-kartica">
+                    <span class="stat-stevilka">5 na 5</span>
+                    <span class="stat-opis">Igralcev na igrišču</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Glavni vsebinski del -->
+    <div class="vsebina">
+
+        <!-- Uvodni razdelek -->
+        <div id="o-kosarki" class="sekcija">
+            <span class="nadnaslov">ZGODOVINA IN OSNOVE</span>
+            <h2>O košarki</h2>
+            <p>
+                Košarka je eden najbolj priljubljenih in najhitreje rastočih ekipnih športov na svetu. 
+                Leta 1891 jo je v ZDA izumil učitelj telesne vzgoje <strong>James Naismith</strong>, 
+                da bi študentom ponudil dinamično zimsko igro v dvorani. Prvi koši so bili kar lesene košare za breskve.
+            </p>
+            <p>
+                Danes je košarka <em>olimpijski šport</em>, ki ga igrajo milijoni ljudi na igriščih po vsem svetu – 
+                od uličnih turnirjev 3x3 do razprodanih aren v ligi NBA in na evropskih prvenstvih.
+            </p>
+        </div>
+
+        <hr>
+
+        <!-- Pravila in oprema v dveh karticah vzporedno -->
+        <div id="pravila-oprema" class="sekcija">
+            <span class="nadnaslov">KAKO POTEKA IGRA</span>
+            <h2>Pravila in potrebna oprema</h2>
+
+            <div class="mreza-dve">
+                <!-- Kartica 1: Urejen seznam pravil -->
+                <div class="kartica">
+                    <h3>Osnovna pravila igre</h3>
+                    <p>Cilj tekme je doseči več točk od nasprotnika z metanjem žoge skozi obroč:</p>
+                    <ol>
+                        <li>Na igrišču tekmujeta dve ekipi s po <strong>petimi igralci</strong> v polju.</li>
+                        <li>Tekma po pravilih FIBA traja <strong>4 četrtine po 10 minut</strong> (v NBA 12 minut).</li>
+                        <li>Ekipa mora zaključiti napad v največ <strong>24 sekundah</strong>.</li>
+                        <li>Prosti met prinese <em>1 točko</em>, met znotraj črte <em>2 točki</em>, met izza črte pa <em>3 točke</em>.</li>
+                    </ol>
+                </div>
+
+                <!-- Kartica 2: Neurejen seznam opreme -->
+                <div class="kartica">
+                    <h3>Ključna oprema</h3>
+                    <p>Za varno in kakovostno igro je najpomembnejša izbira dobrih copat in žoge:</p>
+                    <ul>
+                        <li><strong>Košarkarska žoga:</strong> velikost 7 za moške in velikost 6 za ženske.</li>
+                        <li><strong>Košarkarski copati:</strong> z odličnim oprijemom podplata in oporo za gleženj.</li>
+                        <li><strong>Športni dres in hlače:</strong> lahki, zračni materiali za neovirano gibanje.</li>
+                        <li><strong>Tabla in obroč:</strong> standardni obroč na višini 305 cm z mrežico.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Galerija dveh slik s klikom za povečavo brez JavaScripta -->
+        <div id="galerija" class="sekcija">
+            <span class="nadnaslov">UTRIP IGRIŠČA</span>
+            <h2>Galerija</h2>
+            <div class="galerija-mreza">
+                <div class="slika-okvir">
+                    <a href="#slika1-velika" class="slika-povezava">
+                        <img src="images/slika1.jpg" alt="Košarkarska žoga na lesenem parketu v dvorani" class="slika-sport">
+                    </a>
+                    <p class="opis-slike">Priprava na tekmo – klikni na sliko za povečavo.</p>
+                </div>
+                <div class="slika-okvir">
+                    <a href="#slika2-velika" class="slika-povezava">
+                        <img src="images/slika2.jpg" alt="Košarkarski met na koš med tekmo" class="slika-sport">
+                    </a>
+                    <p class="opis-slike">Odločilni trenutki – klikni na sliko za povečavo.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Celozaslonski prikazi obeh slik (CSS :target) -->
+        <div id="slika1-velika" class="celozaslonska-slika">
+            <a href="#galerija" class="zapri-ozadje"></a>
+            <div class="velika-vsebina">
+                <a href="#galerija" class="gumb-zapri">&times;</a>
+                <img src="images/slika1.jpg" alt="Košarkarska žoga na lesenem parketu v dvorani">
+            </div>
+        </div>
+
+        <div id="slika2-velika" class="celozaslonska-slika">
+            <a href="#galerija" class="zapri-ozadje"></a>
+            <div class="velika-vsebina">
+                <a href="#galerija" class="gumb-zapri">&times;</a>
+                <img src="images/slika2.jpg" alt="Košarkarski met na koš med tekmo">
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Tabela znanih športnikov -->
+        <div id="sportniki" class="sekcija">
+            <span class="nadnaslov">LEGENDE IN ZVEZDNIKI</span>
+            <h2>Znani košarkarji</h2>
+            <p>
+                Zgodovino košarke so zaznamovali izjemni posamezniki, med katerimi imata pomembno 
+                mesto tudi slovenska reprezentanta. Klikni kjerkoli na vrstico za ogled profila na Wikipediji.
+            </p>
+
+            <div class="tabela-ovoj">
+                <table id="tabela-sportniki">
+                    <thead>
+                        <tr>
+                            <th>Ime in priimek</th>
+                            <th>Država</th>
+                            <th>Položaj</th>
+                            <th>Največji dosežki</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><a href="https://sl.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87" target="_blank" rel="noopener noreferrer" class="povezava-igralec"><strong>Luka Dončić</strong></a></td>
+                            <td><span class="oznaka-drzave">Slovenija</span></td>
+                            <td>Organizator igre</td>
+                            <td>Evropski prvak (2017), večkratni udeleženec NBA All-Star</td>
+                        </tr>
+                        <tr>
+                            <td><a href="https://sl.wikipedia.org/wiki/Goran_Dragi%C4%87" target="_blank" rel="noopener noreferrer" class="povezava-igralec"><strong>Goran Dragić</strong></a></td>
+                            <td><span class="oznaka-drzave">Slovenija</span></td>
+                            <td>Organizator igre</td>
+                            <td>Evropski prvak in MVP EuroBasketa 2017</td>
+                        </tr>
+                        <tr>
+                            <td><a href="https://sl.wikipedia.org/wiki/Michael_Jordan" target="_blank" rel="noopener noreferrer" class="povezava-igralec"><strong>Michael Jordan</strong></a></td>
+                            <td><span class="oznaka-drzave">ZDA</span></td>
+                            <td>Branilec</td>
+                            <td>6-kratni prvak lige NBA in 5-kratni MVP rednega dela</td>
+                        </tr>
+                        <tr>
+                            <td><a href="https://sl.wikipedia.org/wiki/LeBron_James" target="_blank" rel="noopener noreferrer" class="povezava-igralec"><strong>LeBron James</strong></a></td>
+                            <td><span class="oznaka-drzave">ZDA</span></td>
+                            <td>Krilo</td>
+                            <td>4-kratni prvak lige NBA in najboljši strelec v zgodovini lige</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Obrazec za prijavo na košarkarske e-novice (Gmail) -->
+        <div id="novice" class="sekcija">
+            <span class="nadnaslov">OSTANI NA TEKOČEM</span>
+            <h2>Prijava na košarkarske e-novice</h2>
+
+            <div class="novice-kartica">
+                <p>
+                    Vpiši svoj <strong>Gmail</strong> ali drug e-poštni naslov in enkrat tedensko prejmi 
+                    sveže rezultate lige NBA, evropskih tekmovanj ter nastope slovenske reprezentance.
+                </p>
+
+                <form action="#prijava-uspesna" method="get" class="obrazec-novice">
+                    <div class="obrazec-vrstica">
+                        <div class="polje-skupina">
+                            <label for="ime-uporabnika">Ime</label>
+                            <input type="text" id="ime-uporabnika" name="ime" placeholder="Tvoje ime" required>
+                        </div>
+
+                        <div class="polje-skupina">
+                            <label for="gmail-naslov">Gmail naslov</label>
+                            <input type="email" id="gmail-naslov" name="email" placeholder="ime.priimek@gmail.com" required>
+                        </div>
+                    </div>
+
+                    <div class="polje-strinjanje">
+                        <input type="checkbox" id="soglasje" name="soglasje" required>
+                        <label for="soglasje">Strinjam se s prejemanjem tedenskih košarkarskih novic na svoj e-poštni naslov.</label>
+                    </div>
+
+                    <button type="submit" class="gumb-prijava">Prijavi se na novice</button>
+                </form>
+
+                <!-- Potrdilo prijave, ki se prikaže po oddaji obrazca (brez JavaScripta) -->
+                <div id="prijava-uspesna" class="potrdilo-prijave">
+                    <strong>Prijava uspešna!</strong> Hvala za prijavo – najnovejše košarkarske novice bodo kmalu v tvojem Gmail predalu.
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Zunanje povezave v obliki gumbov -->
+        <div id="povezave" class="sekcija povezave-blok">
+            <span class="nadnaslov">VEČ INFORMACIJ</span>
+            <h2>Uradne košarkarske povezave</h2>
+            <p>Spremljaj aktualne rezultate, lestvice in uradna pravila na spodnjih spletnih straneh:</p>
+            <div class="povezave">
+                <a href="https://www.kzs.si/" target="_blank" rel="noopener noreferrer" class="povezava-gumb">Košarkarska zveza Slovenije (KZS)</a>
+                <a href="https://www.fiba.basketball/" target="_blank" rel="noopener noreferrer" class="povezava-gumb">Mednarodna zveza FIBA</a>
+                <a href="https://www.nba.com/" target="_blank" rel="noopener noreferrer" class="povezava-gumb">Uradna stran lige NBA</a>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Razdelek z uporabljenimi viri -->
+        <div id="viri" class="sekcija">
+            <span class="nadnaslov">LITERATURA IN PODATKI</span>
+            <h2>Uporabljeni viri</h2>
+            <p>Pri pripravi vsebine, pravil igre in podatkov o košarkarjih so bili uporabljeni naslednji viri:</p>
+            <ul class="seznam-virov">
+                <li>
+                    <strong>Košarkarska zveza Slovenije (KZS):</strong> uradna pravila in podatki o slovenski košarki – 
+                    <a href="https://www.kzs.si/" target="_blank" rel="noopener noreferrer" class="povezava-vir">www.kzs.si</a>
+                </li>
+                <li>
+                    <strong>Mednarodna košarkarska zveza (FIBA):</strong> mednarodna pravila igre in zgodovina košarke – 
+                    <a href="https://www.fiba.basketball/" target="_blank" rel="noopener noreferrer" class="povezava-vir">www.fiba.basketball</a>
+                </li>
+                <li>
+                    <strong>Liga NBA:</strong> uradni podatki o igralcih in zgodovinskih rekordih – 
+                    <a href="https://www.nba.com/" target="_blank" rel="noopener noreferrer" class="povezava-vir">www.nba.com</a>
+                </li>
+                <li>
+                    <strong>Wikipedija (prosta enciklopedija):</strong> biografije in dosežki košarkarjev (
+                    <a href="https://sl.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87" target="_blank" rel="noopener noreferrer" class="povezava-vir">Luka Dončić</a>, 
+                    <a href="https://sl.wikipedia.org/wiki/Goran_Dragi%C4%87" target="_blank" rel="noopener noreferrer" class="povezava-vir">Goran Dragić</a>, 
+                    <a href="https://sl.wikipedia.org/wiki/Michael_Jordan" target="_blank" rel="noopener noreferrer" class="povezava-vir">Michael Jordan</a>, 
+                    <a href="https://sl.wikipedia.org/wiki/LeBron_James" target="_blank" rel="noopener noreferrer" class="povezava-vir">LeBron James</a>)
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Noga spletne strani -->
+    <div id="noga">
+        <p>Projektna naloga iz računalništva • Tema: Šport (Košarka)</p>
+    </div>
+
+</body>
+</html>
